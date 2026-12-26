@@ -465,3 +465,27 @@ footer a { color: var(--accent); text-underline-offset: 3px; }
   .portrait, .artist .portrait { float: none; width: 46%; max-width: 155px; margin: 0 0 1rem; }
   .venues li { grid-template-columns: 98px 1fr; }
 }
+/* MONOCHROME LINK ARROWS */
+
+.note-link span[aria-hidden="true"] {
+  display: none;
+}
+
+.note-link::after {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-left: 4px;
+
+  border-top: 1px solid currentColor;
+  border-right: 1px solid currentColor;
+
+  background: linear-gradient(
+    135deg,
+    transparent 46%,
+    currentColor 46%,
+    currentColor 54%,
+    transparent 54%
+  );
+}
