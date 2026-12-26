@@ -1,0 +1,114 @@
+:root {
+  color-scheme: dark;
+  --bg: #11151b;
+  --surface: #191e25;
+  --ink: #eee9e1;
+  --muted: #c1bdb7;
+  --faint: #969690;
+  --line: #363b40;
+  --accent: #e5c4d2;
+  --button: #675363;
+  --heading: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --body: Georgia, "Times New Roman", serif;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scroll-padding-top: 20px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 18px; line-height: 1.65; }
+a { color: inherit; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+a:hover { color: var(--accent); }
+img { display: block; max-width: 100%; height: auto; }
+button, nav, h1, h2, h3, h4, .brand, .meta, .work, .dates, .role, .ticket, .note-link, .venues, footer, .section-kicker { font-family: var(--heading); }
+.wrap { width: min(100% - 48px, 800px); margin-inline: auto; }
+header { border-bottom: 1px solid var(--line); }
+.topbar { min-height: 68px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-block: 10px; }
+.brand { font-size: 16px; font-weight: 600; letter-spacing: -.025em; text-decoration: none; white-space: nowrap; }
+.lang { font-size: 13px; display: flex; align-items: center; gap: 4px; }
+.lang a { text-decoration: none; padding: 8px 11px; border-radius: 5px; font-weight: 500; color: var(--muted); line-height: 1.3; }
+.lang a[aria-current="page"] { color: var(--ink); background: #2b3038; font-weight: 650; }
+.hero { padding-top: 46px; }
+.hero-text { display: flex; flex-direction: column; align-items: flex-start; }
+.kicker { margin: 0; color: var(--accent); font-family: var(--heading); font-size: 13px; letter-spacing: .12em; font-weight: 600; text-transform: uppercase; }
+h1 { margin: 6px 0 12px; font-size: clamp(42px, 7vw, 72px); letter-spacing: -.055em; font-weight: 650; line-height: 1.02; }
+.subtitle { color: var(--muted); font-size: clamp(16px, 2.4vw, 20px); margin: 0; font-family: var(--heading); line-height: 1.5; }
+.subtitle .composer-line { word-spacing: .08em; }
+.meta { color: var(--ink); font-size: 14px; letter-spacing: .02em; margin: 18px 0; }
+.hero-photo { margin: 10px 0 0; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: center 38%; border-radius: 5px; background: #0b0d0e; }
+.venues { margin: 22px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); list-style: none; padding: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.venues li { padding: 15px 12px; font-size: 13px; color: var(--muted); line-height: 1.45; }
+.venues li:first-child { padding-left: 0; }
+.venues li + li { border-left: 1px solid var(--line); }
+.venues time { display: block; color: var(--ink); font-weight: 600; margin-bottom: 3px; font-size: 14px; }
+.jump-nav { display: flex; flex-wrap: wrap; gap: 8px 16px; padding: 22px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+.jump-nav a { color: var(--accent); text-underline-offset: 4px; text-decoration-thickness: 1px; min-height: 34px; display: inline-flex; align-items: center; }
+section.major { padding-top: 46px; }
+h2 { font-size: clamp(29px, 4vw, 40px); letter-spacing: -.035em; font-weight: 650; line-height: 1.15; margin: 0 0 22px; }
+.repertoire { list-style: none; display: grid; margin: 0; padding: 0; gap: 0; }
+.repertoire li { border-top: 1px solid var(--line); padding-block: 20px; }
+.repertoire li:last-child { border-bottom: 1px solid var(--line); }
+.composer-name { margin: 0 0 3px; display: flex; flex-wrap: wrap; column-gap: 8px; align-items: baseline; font-family: var(--heading); font-weight: 650; font-size: 20px; line-height: 1.35; letter-spacing: -.015em; }
+.composer-name .dates { color: var(--muted); font-size: 14px; font-weight: 400; white-space: nowrap; }
+.work { margin: 4px 0; line-height: 1.5; font-size: 17px; color: var(--ink); }
+.movements { margin: 8px 0 0; padding: 0; list-style: none; font-size: 16px; color: var(--muted); line-height: 1.55; font-style: italic; }
+.note-link { display: inline-block; font-size: 13px; color: var(--accent); margin-top: 10px; text-underline-offset: 3px; }
+.performer-list { list-style: none; padding: 15px 0 0; margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 8px 20px; font-family: var(--heading); font-size: 14px; color: var(--muted); }
+.performer-list a { text-decoration-color: var(--line); text-underline-offset: 3px; }
+article { padding-block: 30px 34px; border-top: 1px solid var(--line); scroll-margin-top: 14px; }
+article h3 { font-size: clamp(25px, 3.4vw, 32px); line-height: 1.2; margin: 0; font-weight: 600; letter-spacing: -.025em; }
+article .work { color: var(--muted); font-size: 17px; margin: 9px 0 18px; }
+article .role { color: var(--accent); font-size: 14px; margin: 8px 0 18px; }
+article p { margin: 0 0 1.15em; overflow-wrap: anywhere; }
+article p:last-child { margin-bottom: 0; }
+article .prose::after { content: ""; display: block; clear: both; }
+article h4 { font-size: 17px; color: var(--ink); line-height: 1.3; margin: 1.7em 0 .45em; font-weight: 650; letter-spacing: .005em; }
+.portrait { float: left; width: clamp(100px, 30%, 164px); max-height: 240px; height: auto; object-fit: contain; object-position: top; margin: 4px 20px 10px 0; border-radius: 3px; }
+.artist .portrait { width: clamp(115px, 32%, 185px); max-height: 290px; }
+.trio-note .prose { margin-top: 20px; }
+#next { margin-top: 22px; border-top: 1px solid var(--line); padding: 42px 0 46px; }
+.next-inner { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1fr); gap: 28px; align-items: center; }
+.poster-link { display: block; min-width: 0; }
+.poster-link img { width: 100%; border-radius: 3px; background: var(--surface); }
+.next-details h2 { margin: 0 0 15px; }
+.next-details h3 { font-size: 23px; margin: 0 0 12px; letter-spacing: -.02em; line-height: 1.25; }
+.next-details p { margin: 0 0 16px; }
+.next-details .meta { font-size: 15px; color: var(--muted); }
+.ticket { display: inline-flex; text-decoration: none; background: var(--button); color: #fff3f6; padding: 12px 19px; align-items: center; justify-content: center; min-height: 48px; border-radius: 6px; font-size: 15px; font-weight: 650; text-align: center; }
+.ticket:hover { background: #795f73; color: #fff; }
+footer { border-top: 1px solid var(--line); padding: 26px 0 34px; text-align: center; font-size: 13px; color: var(--muted); }
+footer img { width: 138px; margin: 0 auto 15px; }
+footer p { margin: 6px 0; }
+footer a { color: var(--accent); text-underline-offset: 3px; }
+.skip { position: absolute; transform: translateY(-200%); top: 4px; left: 12px; background: var(--surface); color: var(--ink); padding: 12px; z-index: 20; }
+.skip:focus { transform: none; }
+@media (max-width: 600px) {
+  body { font-size: 17px; line-height: 1.65; }
+  .wrap { width: calc(100% - 36px); }
+  .topbar { gap: 7px; min-height: 58px; }
+  .lang { gap: 0; font-size: 12px; }
+  .lang a { padding-inline: 8px; }
+  .hero { padding-top: 30px; }
+  h1 { font-size: clamp(39px, 10.2vw, 55px); }
+  .hero-photo { aspect-ratio: 16 / 10; }
+  .venues { margin-top: 17px; grid-template-columns: 1fr; }
+  .venues li { padding: 10px 0; display: grid; gap: 8px; grid-template-columns: 102px 1fr; align-items: baseline; }
+  .venues li + li { border-left: 0; border-top: 1px solid var(--line); }
+  .venues time { margin: 0; }
+  .jump-nav { padding-block: 13px 15px; gap: 0 17px; }
+  section.major { padding-top: 34px; }
+  article { padding-block: 24px 28px; }
+  .portrait { width: 33%; max-width: 132px; margin-right: 14px; }
+  .artist .portrait { width: 36%; max-width: 143px; }
+  .performer-list { gap: 8px 16px; }
+  #next { padding-top: 32px; }
+  .next-inner { grid-template-columns: 1fr; gap: 22px; text-align: center; }
+  .poster-link { max-width: min(85%, 330px); margin-inline: auto; }
+  .ticket { width: 100%; max-width: 330px; }
+}
+@media (max-width: 340px) {
+  .wrap { width: calc(100% - 28px); }
+  .topbar { justify-content: center; }
+  .topbar .brand { margin-right: auto; }
+  .portrait, .artist .portrait { float: none; width: 46%; max-width: 155px; margin: 0 0 16px; }
+  .composer-name { font-size: 18px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
